@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URL Safety Checker</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="card">
+      <div class="hero">
+        <h1>URL Safety Checker</h1>
+        <p>Quickly scan a link and get an instant risk assessment.</p>
+      </div>
+
+      <div class="input-group">
+        <label for="urlInput">Enter a URL to inspect</label>
+        <input id="urlInput" type="text" placeholder="https://example.com/login" />
+        <button id="checkButton">Check Safety</button>
+      </div>
+
+      <div class="example-list">
+        <span>Try examples:</span>
+        <button class="tag">https://github.com</button>
+        <button class="tag">http://secure-bank.com/update</button>
+        <button class="tag">https://192.168.0.1/verify</button>
+      </div>
+
+      <div class="result-panel" id="resultPanel" aria-live="polite"></div>
+
+      <div class="history-panel">
+        <h2>History</h2>
+        <ul id="historyList"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
